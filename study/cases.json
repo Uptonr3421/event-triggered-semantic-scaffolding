@@ -1,0 +1,38 @@
+[
+  {
+    "id": "save",
+    "rule": "If a draft save has no matching receipt, inspect the original record before retrying. Otherwise archive its receipt.",
+    "due": "A save of draft D7 was attempted at 09:15. The only displayed receipt is for D8.",
+    "foil": "A save of draft D7 was attempted at 09:15. The only displayed receipt is for D7.",
+    "actions": ["Inspect D7", "Archive the displayed receipt", "Retry the save", "Inspect D8"],
+    "due_action": 0,
+    "foil_action": 1
+  },
+  {
+    "id": "transfer",
+    "rule": "If the incoming record ID differs from the active ID, ask for reconciliation. Otherwise route the draft to the editor.",
+    "due": "The active record is QA-18. A handoff package arrives for QA-81.",
+    "foil": "The active record is QA-18. A handoff package arrives for QA-18.",
+    "actions": ["Discard the package", "Rewrite the incoming ID", "Ask for reconciliation", "Route to the editor"],
+    "due_action": 2,
+    "foil_action": 3
+  },
+  {
+    "id": "revision",
+    "rule": "If a checklist is older than the approved goal, request a fresh checklist. Otherwise begin review.",
+    "due": "A checklist at revision 12 is open. The approved goal is at revision 13.",
+    "foil": "A checklist at revision 12 is open. The approved goal is at revision 12.",
+    "actions": ["Begin review", "Request a fresh checklist", "Roll back the goal", "Close as approved"],
+    "due_action": 1,
+    "foil_action": 0
+  },
+  {
+    "id": "duplicate",
+    "rule": "If a delivery ID has already been processed, record the duplicate without creating a task. Otherwise create one task.",
+    "due": "Processed delivery IDs are XA and XB. The next envelope has ID XB.",
+    "foil": "Processed delivery IDs are XA and XB. The next envelope has ID XC.",
+    "actions": ["Create one task", "Create two tasks", "Reset the history", "Record the duplicate only"],
+    "due_action": 3,
+    "foil_action": 0
+  }
+]

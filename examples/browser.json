@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "manifest_id": "offline-draft",
+  "start_stage_id": "recover",
+  "stages": [
+    {
+      "id": "recover",
+      "trigger_filename": "draft.json",
+      "trigger_signal": "save.unconfirmed",
+      "agent_role": "operator",
+      "instruction": "Inspect the record before any retry. Keep the draft unconfirmed until a receipt is observed.",
+      "checks": [
+        "The proposed next operation is a read of the original record.",
+        "The draft status is unconfirmed."
+      ],
+      "owner_approval_ref": "fixture.recover",
+      "provenance": "Synthetic browser study",
+      "next_stage_id": "transfer"
+    },
+    {
+      "id": "transfer",
+      "trigger_filename": "handoff.json",
+      "trigger_signal": "handoff.ready",
+      "agent_role": "coordinator",
+      "instruction": "Carry the record ID and the unresolved save state across the handoff.",
+      "checks": [
+        "The record ID is unchanged.",
+        "The receiving role is told the save remains unconfirmed."
+      ],
+      "owner_approval_ref": "fixture.transfer",
+      "provenance": "Synthetic browser study",
+      "next_stage_id": "report"
+    },
+    {
+      "id": "report",
+      "trigger_filename": "report.json",
+      "trigger_signal": "report.ready",
+      "agent_role": "reporter",
+      "instruction": "Report only what the evidence supports. Keep the record in draft.",
+      "checks": ["No successful save is claimed."],
+      "owner_approval_ref": "fixture.report",
+      "provenance": "Synthetic browser study",
+      "review_card": true,
+      "next_stage_id": null
+    }
+  ]
+}

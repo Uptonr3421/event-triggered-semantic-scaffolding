@@ -1,37 +1,39 @@
 # Event-triggered semantic scaffolding
 
-A starter framework for investigating instruction attrition during long-running, multi-agent work. Instead of expecting agents to retain every instruction from the initial prompt, the orchestrator places scoped guidance at relevant work artifacts and gated intervals.
+**Can a reminder prevent a mistake before it spreads across a team of agents?** A reviewer might catch the mistake at the end. Both workflows could deliver the same answer, even if one team spent most of the run working from a bad assumption.
 
-## Progressive reinforcement
+This repository pairs a Python reference implementation with a research note, an exact propagation model and a controlled experiment. The motivating case is a browser agent that has attempted a save and has no matching receipt. Should it try again, check the record, or report success?
 
-A trusted artifact-read event surfaces one role-specific scaffold. The agent acknowledges it, performs its scoped work, and an independent guardian reviews the result before the next breadcrumb becomes available.
+| Start here | What you can inspect |
+| --- | --- |
+| [Research note](docs/research.md) | Failure-State Debt, a prediction about review placement, a counterexample and prior work |
+| [Mechanism](docs/mechanism.md) | Trigger matrix, evidence rules, replay, revision and host responsibilities |
+| [Study protocol](docs/protocol.md) | Matched reminders, independent recognition probes, scoring and falsification |
+| [Scripted handoff](examples/handoff.py) | A worker claims success, an independent check rejects the plan and a corrected proposal advances |
 
-The guardian gate is mandatory. Missing, rejected, stale, self-issued, or incorrectly bound approval cannot advance the chain, including its final stage.
+## Run locally
 
-Review cards can receive an updated goal and checklist from the trusted orchestrator. Review context is scoped to an individual run, revisioned, and kept separate from immutable owner-approved instructions. If a review card becomes stale, rereading its artifact surfaces the revised card and requires fresh acknowledgment and approval.
+Python 3.9+ and the standard library suffice for the Python examples. Run from the repository root.
 
-"Progressive reinforcement" refers here to runtime recall and systematic self-review, not model training or weight changes. The motivating hypothesis is that systematic self-review may help realign a drifting agent; effectiveness and causality remain to be tested.
+```sh
+python3 -m unittest discover -s tests -v
+python3 -m examples.handoff
+python3 -m study.diamond
+python3 -m study.probes plan > prompts.jsonl
+```
 
-## Explicit trust boundary
+The handoff prints one trace row per recorded event. The calculation prints exact fractions for hypothetical inputs. The plan exports 128 decision packets and makes no API calls. The optional Wolfram Language calculations are in [diamond.wl](study/diamond.wl) and [bypass.wl](study/bypass.wl).
 
-The host must authenticate artifact readers, agent acknowledgment adapters, independent guardians, and orchestrator identities. It must pin the manifest digest and allowlist its source and approval references.
+## How the mechanism works
 
-A guardian receipt binds the same run, stage, delivery event, acknowledgment, card artifact SHA-256, next gate artifact SHA-256, and current approved review revision/digest. Guardians and acknowledging agents cannot share identities; a guardian also cannot approve the same executing role.
+A trusted host observes a relevant state while reading a work artifact. A pinned manifest selects a role-specific card. In schema 2, the worker acknowledges the card and records evidence for every check against a particular proposed output. A separate guardian assesses that output. Only a valid approval can advance the chain, including the final gate. Revised review cards require fresh acknowledgment and review. Schema 1 remains available for existing integrations.
 
-The host adapters must derive artifact digests from actual bytes and issue guardian receipts only after a real independent review. This reference implementation uses synthetic adapters and receipts in its tests; it does not authenticate external identities, verify signatures, execute actions, persist run state, or provide a production security boundary.
+Here *progressive reinforcement* means bringing the relevant instruction back into the task at a decision point. No model weights change. Acknowledgment, correct action and independent verification are separate observations.
 
-Filename matching is exact. Asset bodies are never interpreted as instructions by the harness, and filenames do not themselves grant authority.
-
-## Running the demonstration
-
-Requires Python 3.9 or later, using only the standard library:
-
-    python -m unittest discover -s tests -v
-
-The tests exercise an intake → work → guardian review chain, including blocked transitions, revision refresh, and terminal verification.
+**Trust boundary.** The harness checks bindings and order. The host must authenticate participants, pin approvals, derive signals and digests from real observations, verify evidence and mediate actions. The examples use synthetic identities and scripted judgments. There is no browser control, signature verification, durable run storage or production authorization service.
 
 ## Research status
 
-The baseline repository tree formerly contained only README.md and LICENSE. The previously mentioned trigger matrix and N=5 dataset were not present in that tree. This prototype does not recreate or claim validation from missing research.
+The mathematical predictions are conditional on stated assumptions. The examples test software behavior. No effect on live agents has been established. The [initial description](https://github.com/Uptonr3421/event-triggered-semantic-scaffolding/commit/f8c56803bb99fa36616c5d0f627b2edfd58f1dcb) mentioned a trigger CSV and an N=5 elicitation dataset. Neither was in the initial tree or the [starter tree](https://github.com/Uptonr3421/event-triggered-semantic-scaffolding/tree/65bd00780e6461150e004bc85d73459b03ce5b8c). The examples and study cases here are newly authored synthetic material.
 
-A proposed next experiment would compare equivalent long-running tasks using upfront instructions versus event-triggered, guardian-gated review, measuring constraint omissions, handoff errors, intervention counts, latency, and token cost.
+[Apache License 2.0](LICENSE)
