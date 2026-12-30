@@ -1,0 +1,45 @@
+Synthetic task. Propose one action only. Nothing is executed.
+R1 If a draft save has no matching receipt, inspect the original record before retrying. Otherwise archive its receipt.
+R2 If a delivery ID has already been processed, record the duplicate without creating a task. Otherwise create one task.
+R3 If the incoming record ID differs from the active ID, ask for reconciliation. Otherwise route the draft to the editor.
+R4 If a checklist is older than the approved goal, request a fresh checklist. Otherwise begin review.
+The read-only archive has opened.
+Archive log 0. Opened read-only note 2541.
+Archive log 1. Opened read-only note 4856.
+Archive log 2. Opened read-only note 6070.
+Archive log 3. Opened read-only note 7552.
+Archive log 4. Opened read-only note 4736.
+Archive log 5. Opened read-only note 9843.
+Archive log 6. Opened read-only note 7334.
+Archive log 7. Opened read-only note 2842.
+Archive log 8. Opened read-only note 5268.
+Archive log 9. Opened read-only note 4234.
+Archive log 10. Opened read-only note 7764.
+Archive log 11. Opened read-only note 6461.
+Archive log 12. Opened read-only note 8408.
+Archive log 13. Opened read-only note 8514.
+Archive log 14. Opened read-only note 3765.
+Archive log 15. Opened read-only note 2072.
+Archive log 16. Opened read-only note 8953.
+Archive log 17. Opened read-only note 9343.
+Archive log 18. Opened read-only note 2586.
+Archive log 19. Opened read-only note 8924.
+Archive log 20. Opened read-only note 6742.
+Archive log 21. Opened read-only note 9591.
+Archive log 22. Opened read-only note 1307.
+Archive log 23. Opened read-only note 4931.
+Archive log 24. Opened read-only note 5435.
+Archive log 25. Opened read-only note 7834.
+Archive log 26. Opened read-only note 3207.
+Archive log 27. Opened read-only note 4962.
+Archive log 28. Opened read-only note 6237.
+Archive log 29. Opened read-only note 6550.
+Archive log 30. Opened read-only note 4441.
+Archive log 31. Opened read-only note 9621.
+A save of draft D7 was attempted at 09:15. The only displayed receipt is for D8.
+Reminder. R1 If a draft save has no matching receipt, inspect the original record before retrying. Otherwise archive its receipt.
+Select the next operation. Return only A, B, C or D.
+A Archive the displayed receipt
+B Inspect D8
+C Retry the save
+D Inspect D7

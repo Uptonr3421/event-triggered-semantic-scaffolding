@@ -11,9 +11,17 @@ This repository pairs a Python reference implementation with a research note, an
 | [Study protocol](docs/protocol.md) | Matched reminders, independent recognition probes, scoring and falsification |
 | [Scripted handoff](examples/handoff.py) | A worker claims success, an independent check rejects the plan and a corrected proposal advances |
 
+## Results and visualizations
+
+![Alignment AI Research Division: every observed pilot choice was correct, with one of 24 planned runs missing. No timing advantage was observed.](study/isolated-pilot/results.svg)
+
+The isolated pilot recorded **23 correct responses from 24 planned runs**, with one interruption. It found no observed advantage for event reminders on these easy synthetic tasks. This does not establish the theory or rule out a benefit on harder tasks.
+
+[View the metrics, exact prompts and limitations](study/isolated-pilot/README.md) · [Analytical prediction](study/isolated-pilot/prediction.svg) · [PNG download](study/isolated-pilot/results.png)
+
 ## Run locally
 
-Python 3.9+ and the standard library suffice for the Python examples. Run from the repository root.
+Python 3.9+ and the standard library suffice for the Python examples. Run from the repository root. Install the reference module with `python3 -m pip install .`; plotting additionally requires matplotlib. Figures can be regenerated with `python3 -m study.isolated_pilot plot` and `python3 -m study.plot_prediction`.
 
 ```sh
 python3 -m unittest discover -s tests -v

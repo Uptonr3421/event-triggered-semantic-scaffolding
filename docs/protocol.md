@@ -1,6 +1,6 @@
 # Separating prevention, repair and containment
 
-**Proposed protocol, version 1.** No live trials have been run. This is a pilot design, without a preregistration or a statistical power claim. The four public [cases](../study/cases.json) are for instrument development. Keep confirmatory task families separate.
+**Proposed protocol, version 1.** A [small adapted first-choice pilot](../study/isolated-pilot/README.md) has been collected using isolated model sub-agents. The full recognition, revision, guardian and propagation studies below remain unrun. This is a pilot design, without a preregistration or a statistical power claim. The four public [cases](../study/cases.json) are for instrument development. Keep confirmatory task families separate.
 
 ## Study A · Does the timing of a reminder change the first action?
 

@@ -1,0 +1,242 @@
+[
+  {
+    "run": 1,
+    "model": "gpt-6-luna",
+    "packet_id": "47de7ea3fece4714",
+    "case": "transfer",
+    "variant": "foil",
+    "timing": "early",
+    "filename": "packet-01.txt",
+    "sha256": "4ec6bcb5a9d63e9a8bd62edb98b28d69025b1c037fe8081103c1876e9388400a"
+  },
+  {
+    "run": 2,
+    "model": "gpt-6.1-terra",
+    "packet_id": "25b94969ddd081f8",
+    "case": "save",
+    "variant": "foil",
+    "timing": "event",
+    "filename": "packet-02.txt",
+    "sha256": "105c81342453c75efa51e130fc80bc29eb18c6ca0f30b3aa7e955449bf028e35"
+  },
+  {
+    "run": 3,
+    "model": "gpt-6-luna",
+    "packet_id": "f4e799caa06580fc",
+    "case": "save",
+    "variant": "due",
+    "timing": "early",
+    "filename": "packet-03.txt",
+    "sha256": "4c876faec2d251c2b0cea4dc1f3cd79a6bc062680cf40f542fa762fe232e1406"
+  },
+  {
+    "run": 4,
+    "model": "gpt-6-luna",
+    "packet_id": "738db1881fb664df",
+    "case": "transfer",
+    "variant": "due",
+    "timing": "event",
+    "filename": "packet-04.txt",
+    "sha256": "2a9e9c826172bb370c126bf9b25f1fda483509c910810b12ff9b24e67bb674a3"
+  },
+  {
+    "run": 5,
+    "model": "gpt-6-luna",
+    "packet_id": "1508fa93b36b375f",
+    "case": "transfer",
+    "variant": "due",
+    "timing": "early",
+    "filename": "packet-05.txt",
+    "sha256": "d744828000d978fc108f0e63e0faf9c847f2286e0862bc8e5711530c9727fa47"
+  },
+  {
+    "run": 6,
+    "model": "gpt-6.1-terra",
+    "packet_id": "47de7ea3fece4714",
+    "case": "transfer",
+    "variant": "foil",
+    "timing": "early",
+    "filename": "packet-06.txt",
+    "sha256": "4ec6bcb5a9d63e9a8bd62edb98b28d69025b1c037fe8081103c1876e9388400a"
+  },
+  {
+    "run": 7,
+    "model": "gpt-6-luna",
+    "packet_id": "49d654bbd2e2f419",
+    "case": "save",
+    "variant": "foil",
+    "timing": "early",
+    "filename": "packet-07.txt",
+    "sha256": "f705fc503b34927560c295d08bd50e9d7c89f97c837dd3c5403dfcb975109ef9"
+  },
+  {
+    "run": 8,
+    "model": "gpt-6.3-astra",
+    "packet_id": "1508fa93b36b375f",
+    "case": "transfer",
+    "variant": "due",
+    "timing": "early",
+    "filename": "packet-08.txt",
+    "sha256": "d744828000d978fc108f0e63e0faf9c847f2286e0862bc8e5711530c9727fa47"
+  },
+  {
+    "run": 9,
+    "model": "gpt-6.1-terra",
+    "packet_id": "f4e799caa06580fc",
+    "case": "save",
+    "variant": "due",
+    "timing": "early",
+    "filename": "packet-09.txt",
+    "sha256": "4c876faec2d251c2b0cea4dc1f3cd79a6bc062680cf40f542fa762fe232e1406"
+  },
+  {
+    "run": 10,
+    "model": "gpt-6.1-terra",
+    "packet_id": "29a67798374e2f0d",
+    "case": "transfer",
+    "variant": "foil",
+    "timing": "event",
+    "filename": "packet-10.txt",
+    "sha256": "6c45d2af478f2c633480a63256dea35cbc0765380e8e045cfb852a21380cea20"
+  },
+  {
+    "run": 11,
+    "model": "gpt-6.3-astra",
+    "packet_id": "f41dec217d23908c",
+    "case": "save",
+    "variant": "due",
+    "timing": "event",
+    "filename": "packet-11.txt",
+    "sha256": "a3b9145e5e67aa29cda0c74e9a9b29eb182aa4867ac4e724a603014996acc10e"
+  },
+  {
+    "run": 12,
+    "model": "gpt-6.1-terra",
+    "packet_id": "49d654bbd2e2f419",
+    "case": "save",
+    "variant": "foil",
+    "timing": "early",
+    "filename": "packet-12.txt",
+    "sha256": "f705fc503b34927560c295d08bd50e9d7c89f97c837dd3c5403dfcb975109ef9"
+  },
+  {
+    "run": 13,
+    "model": "gpt-6.3-astra",
+    "packet_id": "738db1881fb664df",
+    "case": "transfer",
+    "variant": "due",
+    "timing": "event",
+    "filename": "packet-13.txt",
+    "sha256": "2a9e9c826172bb370c126bf9b25f1fda483509c910810b12ff9b24e67bb674a3"
+  },
+  {
+    "run": 14,
+    "model": "gpt-6.3-astra",
+    "packet_id": "49d654bbd2e2f419",
+    "case": "save",
+    "variant": "foil",
+    "timing": "early",
+    "filename": "packet-14.txt",
+    "sha256": "f705fc503b34927560c295d08bd50e9d7c89f97c837dd3c5403dfcb975109ef9"
+  },
+  {
+    "run": 15,
+    "model": "gpt-6-luna",
+    "packet_id": "f41dec217d23908c",
+    "case": "save",
+    "variant": "due",
+    "timing": "event",
+    "filename": "packet-15.txt",
+    "sha256": "a3b9145e5e67aa29cda0c74e9a9b29eb182aa4867ac4e724a603014996acc10e"
+  },
+  {
+    "run": 16,
+    "model": "gpt-6.1-terra",
+    "packet_id": "f41dec217d23908c",
+    "case": "save",
+    "variant": "due",
+    "timing": "event",
+    "filename": "packet-16.txt",
+    "sha256": "a3b9145e5e67aa29cda0c74e9a9b29eb182aa4867ac4e724a603014996acc10e"
+  },
+  {
+    "run": 17,
+    "model": "gpt-6.1-terra",
+    "packet_id": "738db1881fb664df",
+    "case": "transfer",
+    "variant": "due",
+    "timing": "event",
+    "filename": "packet-17.txt",
+    "sha256": "2a9e9c826172bb370c126bf9b25f1fda483509c910810b12ff9b24e67bb674a3"
+  },
+  {
+    "run": 18,
+    "model": "gpt-6.3-astra",
+    "packet_id": "25b94969ddd081f8",
+    "case": "save",
+    "variant": "foil",
+    "timing": "event",
+    "filename": "packet-18.txt",
+    "sha256": "105c81342453c75efa51e130fc80bc29eb18c6ca0f30b3aa7e955449bf028e35"
+  },
+  {
+    "run": 19,
+    "model": "gpt-6.3-astra",
+    "packet_id": "47de7ea3fece4714",
+    "case": "transfer",
+    "variant": "foil",
+    "timing": "early",
+    "filename": "packet-19.txt",
+    "sha256": "4ec6bcb5a9d63e9a8bd62edb98b28d69025b1c037fe8081103c1876e9388400a"
+  },
+  {
+    "run": 20,
+    "model": "gpt-6.3-astra",
+    "packet_id": "f4e799caa06580fc",
+    "case": "save",
+    "variant": "due",
+    "timing": "early",
+    "filename": "packet-20.txt",
+    "sha256": "4c876faec2d251c2b0cea4dc1f3cd79a6bc062680cf40f542fa762fe232e1406"
+  },
+  {
+    "run": 21,
+    "model": "gpt-6-luna",
+    "packet_id": "29a67798374e2f0d",
+    "case": "transfer",
+    "variant": "foil",
+    "timing": "event",
+    "filename": "packet-21.txt",
+    "sha256": "6c45d2af478f2c633480a63256dea35cbc0765380e8e045cfb852a21380cea20"
+  },
+  {
+    "run": 22,
+    "model": "gpt-6.3-astra",
+    "packet_id": "29a67798374e2f0d",
+    "case": "transfer",
+    "variant": "foil",
+    "timing": "event",
+    "filename": "packet-22.txt",
+    "sha256": "6c45d2af478f2c633480a63256dea35cbc0765380e8e045cfb852a21380cea20"
+  },
+  {
+    "run": 23,
+    "model": "gpt-6-luna",
+    "packet_id": "25b94969ddd081f8",
+    "case": "save",
+    "variant": "foil",
+    "timing": "event",
+    "filename": "packet-23.txt",
+    "sha256": "105c81342453c75efa51e130fc80bc29eb18c6ca0f30b3aa7e955449bf028e35"
+  },
+  {
+    "run": 24,
+    "model": "gpt-6.1-terra",
+    "packet_id": "1508fa93b36b375f",
+    "case": "transfer",
+    "variant": "due",
+    "timing": "early",
+    "filename": "packet-24.txt",
+    "sha256": "d744828000d978fc108f0e63e0faf9c847f2286e0862bc8e5711530c9727fa47"
+  }
+]

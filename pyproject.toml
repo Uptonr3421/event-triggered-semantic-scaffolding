@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "event-triggered-semantic-scaffolding"
+version = "0.1.0"
+description = "Research reference harness for event-triggered semantic scaffolding"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+
+[project.urls]
+Repository = "https://github.com/Uptonr3421/event-triggered-semantic-scaffolding"
+
+[tool.setuptools]
+py-modules = ["scaffold_manager"]

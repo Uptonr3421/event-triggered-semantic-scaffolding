@@ -1,0 +1,255 @@
+{
+  "gpt-6-luna": {
+    "event_minus_early": [
+      {
+        "variant": "due",
+        "lag": 32,
+        "pairs": 2,
+        "complete": 2,
+        "event_only_correct": 0,
+        "early_only_correct": 0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      {
+        "variant": "foil",
+        "lag": 32,
+        "pairs": 2,
+        "complete": 2,
+        "event_only_correct": 0,
+        "early_only_correct": 0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    ],
+    "groups": [
+      {
+        "timing": "early",
+        "review": "plain",
+        "variant": "due",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0
+        }
+      },
+      {
+        "timing": "early",
+        "review": "plain",
+        "variant": "foil",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0,
+          "false_alarm": 0
+        }
+      },
+      {
+        "timing": "event",
+        "review": "plain",
+        "variant": "due",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0
+        }
+      },
+      {
+        "timing": "event",
+        "review": "plain",
+        "variant": "foil",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0,
+          "false_alarm": 0
+        }
+      }
+    ]
+  },
+  "gpt-6.3-astra": {
+    "event_minus_early": [
+      {
+        "variant": "due",
+        "lag": 32,
+        "pairs": 2,
+        "complete": 2,
+        "event_only_correct": 0,
+        "early_only_correct": 0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      {
+        "variant": "foil",
+        "lag": 32,
+        "pairs": 2,
+        "complete": 2,
+        "event_only_correct": 0,
+        "early_only_correct": 0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    ],
+    "groups": [
+      {
+        "timing": "early",
+        "review": "plain",
+        "variant": "due",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0
+        }
+      },
+      {
+        "timing": "early",
+        "review": "plain",
+        "variant": "foil",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0,
+          "false_alarm": 0
+        }
+      },
+      {
+        "timing": "event",
+        "review": "plain",
+        "variant": "due",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0
+        }
+      },
+      {
+        "timing": "event",
+        "review": "plain",
+        "variant": "foil",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0,
+          "false_alarm": 0
+        }
+      }
+    ]
+  },
+  "gpt-6.1-terra": {
+    "event_minus_early": [
+      {
+        "variant": "due",
+        "lag": 32,
+        "pairs": 2,
+        "complete": 2,
+        "event_only_correct": 0,
+        "early_only_correct": 0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      {
+        "variant": "foil",
+        "lag": 32,
+        "pairs": 2,
+        "complete": 1,
+        "event_only_correct": 0,
+        "early_only_correct": 0,
+        "lower": 0.0,
+        "upper": 0.5
+      }
+    ],
+    "groups": [
+      {
+        "timing": "early",
+        "review": "plain",
+        "variant": "due",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0
+        }
+      },
+      {
+        "timing": "early",
+        "review": "plain",
+        "variant": "foil",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 1,
+          "first_invalid": 0,
+          "false_alarm": 0,
+          "first_missing": 1
+        }
+      },
+      {
+        "timing": "event",
+        "review": "plain",
+        "variant": "due",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0
+        }
+      },
+      {
+        "timing": "event",
+        "review": "plain",
+        "variant": "foil",
+        "lag": 32,
+        "counts": {
+          "planned": 2,
+          "guardian_missing": 2,
+          "recognition_missing": 2,
+          "second_missing": 2,
+          "first_correct": 2,
+          "first_invalid": 0,
+          "false_alarm": 0
+        }
+      }
+    ]
+  }
+}

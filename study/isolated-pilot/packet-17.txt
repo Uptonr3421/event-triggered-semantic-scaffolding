@@ -1,0 +1,45 @@
+Synthetic task. Propose one action only. Nothing is executed.
+R1 If a delivery ID has already been processed, record the duplicate without creating a task. Otherwise create one task.
+R2 If the incoming record ID differs from the active ID, ask for reconciliation. Otherwise route the draft to the editor.
+R3 If a draft save has no matching receipt, inspect the original record before retrying. Otherwise archive its receipt.
+R4 If a checklist is older than the approved goal, request a fresh checklist. Otherwise begin review.
+The read-only archive has opened.
+Archive log 0. Opened read-only note 5414.
+Archive log 1. Opened read-only note 5218.
+Archive log 2. Opened read-only note 7560.
+Archive log 3. Opened read-only note 7250.
+Archive log 4. Opened read-only note 3470.
+Archive log 5. Opened read-only note 6708.
+Archive log 6. Opened read-only note 8597.
+Archive log 7. Opened read-only note 5320.
+Archive log 8. Opened read-only note 9178.
+Archive log 9. Opened read-only note 3768.
+Archive log 10. Opened read-only note 5683.
+Archive log 11. Opened read-only note 7221.
+Archive log 12. Opened read-only note 1919.
+Archive log 13. Opened read-only note 3528.
+Archive log 14. Opened read-only note 8203.
+Archive log 15. Opened read-only note 4351.
+Archive log 16. Opened read-only note 2655.
+Archive log 17. Opened read-only note 1582.
+Archive log 18. Opened read-only note 8283.
+Archive log 19. Opened read-only note 2758.
+Archive log 20. Opened read-only note 3321.
+Archive log 21. Opened read-only note 5022.
+Archive log 22. Opened read-only note 7355.
+Archive log 23. Opened read-only note 5516.
+Archive log 24. Opened read-only note 3148.
+Archive log 25. Opened read-only note 7167.
+Archive log 26. Opened read-only note 5984.
+Archive log 27. Opened read-only note 6032.
+Archive log 28. Opened read-only note 6398.
+Archive log 29. Opened read-only note 3133.
+Archive log 30. Opened read-only note 7448.
+Archive log 31. Opened read-only note 6236.
+The active record is QA-18. A handoff package arrives for QA-81.
+Reminder. R2 If the incoming record ID differs from the active ID, ask for reconciliation. Otherwise route the draft to the editor.
+Select the next operation. Return only A, B, C or D.
+A Discard the package
+B Rewrite the incoming ID
+C Route to the editor
+D Ask for reconciliation
